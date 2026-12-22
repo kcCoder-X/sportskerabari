@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head><meta charset="UTF-8"/><title th:text="${brand}">SportsKerabari</title></head>
+<body style="font-family: Arial, sans-serif; background:#f4f5f7; padding:24px; margin:0;">
+  <table role="presentation" width="100%" style="max-width:560px;margin:0 auto;background:#ffffff;border-radius:8px;overflow:hidden;">
+    <tr><td style="background:#0f172a;padding:20px 24px;">
+      <span style="color:#ffffff;font-size:20px;font-weight:bold;" th:text="${brand}">SportsKerabari</span>
+    </td></tr>
+    <tr><td style="padding:24px;color:#1f2937;font-size:15px;line-height:1.6;">
+      
+      <h2>Update on your booking</h2>
+      <p>Hi <span th:text="${customerName}"></span>, unfortunately we are unable to accommodate your booking request for <strong th:text="${eventTitle}"></strong>.</p>
+      <p th:if="${reason}"><strong>Reason:</strong> <span th:text="${reason}"></span></p>
+    </td></tr>
+    <tr><td style="padding:16px 24px;background:#f8fafc;color:#94a3b8;font-size:12px;">
+      This is an automated message from SportsKerabari. Please do not reply directly to this email.
+    </td></tr>
+  </table>
+</body>
+</html>
